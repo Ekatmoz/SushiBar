@@ -3,8 +3,65 @@
 @tailwind utilities;
 
 @layer base {
-
   body {
-    @apply bg-[#1A1A1F] text-white relative font-sans h-screen overflow-x-hidden;
+    @apply bg-[#1A1A1F] text-white relative font-sans min-h-screen overflow-x-hidden;
+  }
+
+  img {
+    @apply max-w-full h-auto;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-7xl px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+
+  .page-heading {
+    @apply text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-white text-balance;
+  }
+
+  .section-heading {
+    @apply text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-balance;
+  }
+
+  .section-kicker {
+    @apply text-base sm:text-xl leading-8 text-pretty;
+  }
+
+  .body-copy {
+    @apply text-base leading-7;
+  }
+
+  .page-header {
+    @apply mx-auto max-w-3xl text-center;
+  }
+
+  .content-stack {
+    @apply space-y-4;
+  }
+
+  .gradient-badge {
+    @apply relative mx-auto w-fit max-w-full p-[3px] bg-gradient-to-r from-[#656565] to-[#e99b63] shadow-[0_0_15px_rgba(255,255,255,0.4)] rounded-full;
+  }
+
+  .gradient-badge-inner {
+    @apply bg-[#1A1A1F] rounded-full flex items-center justify-center gap-1 px-4 py-2 text-sm text-center;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-1 bg-[#a7a7a7] text-black py-2.5 px-8 rounded-full font-medium transition-colors duration-200 hover:bg-white cursor-pointer;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center font-semibold text-white hover:underline;
+  }
+
+  .section-actions {
+    @apply mt-8 flex flex-wrap items-center justify-end gap-4 sm:gap-6;
   }
 }

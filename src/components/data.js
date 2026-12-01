@@ -35,8 +35,7 @@ const productTranslations = {
     {
       id: 5,
       name: 'Premium Sushi Boat',
-      description:
-        '8 pcs sake maki, 4 pcs California maki, 8 pcs futomaki, 8 pcs Philadelphia maki, 1 pc chuka nigiri, 1 pc tobiko gunkan nigiri, 1 pc ikura gunkan nigiri, 2 pcs unagi nigiri, 1 pc sake sashimi, blanched edamame.',
+      description:'8 pcs sake maki, 4 pcs California maki, 8 pcs futomaki, 8 pcs Philadelphia maki, 1 pc chuka nigiri, 1 pc tobiko gunkan nigiri, 1 pc ikura gunkan nigiri, 2 pcs unagi nigiri, 1 pc sake sashimi, blanched edamame.',
       price: '21990 Ft',
       image: '/premium.webp',
       imageAlt: 'Premium Sushi Boat',
@@ -44,8 +43,7 @@ const productTranslations = {
     {
       id: 6,
       name: 'Bento Box 3',
-      description:
-        'Tempura shrimp with sweet chili, 8 pcs sushi (sake maki, kappa maki, Arizona maki, California maki), 2 pcs nigiri (chuka, ebi), and Japanese mochi with seasonal fruits.',
+      description:'Tempura shrimp with sweet chili, 8 pcs sushi (sake maki, kappa maki, Arizona maki, California maki), 2 pcs nigiri (chuka, ebi), and Japanese mochi with seasonal fruits.',
       price: '5990 Ft',
       image: '/Bento.jpeg',
       imageAlt: 'Bento Box',

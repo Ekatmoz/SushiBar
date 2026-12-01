@@ -21,18 +21,18 @@ const Home = () => {
       {isOpen && (
         <div className='fixed inset-0 z-50 flex items-center justify-center'>
           <div className='fixed inset-0 bg-gray-500/75' onClick={() => setIsOpen(false)}></div>
-          <div className='relative bg-opacity-60 bg-white border border-gray-200 rounded-lg shadow-xl max-w-lg w-full p-6 z-10'>
+          <div className='relative bg-opacity-60 bg-white border border-gray-200 rounded-lg shadow-xl max-w-lg w-full mx-4 p-6 z-10'>
             <div
-              className='w-100 h-64 rounded-xl bg-center bg-cover bg-no-repeat border-2 border-gray-200'
+              className='w-full h-64 rounded-xl bg-center bg-cover bg-no-repeat border-2 border-gray-200'
               style={{ backgroundImage: "url('/delivery.webp')" }}
             ></div>
-            <h3 className='text-lg text-center text-gray-900 mt-8 text-pretty sm:text-xl/8'>
+            <h3 className='text-lg text-center text-gray-900 mt-6 text-pretty sm:text-xl/8'>
               🍜 Nincs kiszállítási díj!🥢
             </h3>
-            <h5 className='text-base text-center text-gray-900 mt-8 text-pretty sm:text-xl/6'>
+            <p className='text-base text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-lg'>
               Minden weboldalunkon leadott rendelést bármelyik szállítási területünkre díjmentesen szállítjuk ki!
-            </h5>
-            <div className='mt-4 flex justify-end gap-2'>
+            </p>
+            <div className='mt-6 flex justify-end gap-2'>
               <a
                 className='px-4 py-2 bg-gray-600 rounded hover:bg-gray-300'
                 href='https://rendeles.sushibarsiofok.com/rendeles'

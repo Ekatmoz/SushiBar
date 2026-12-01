@@ -35,7 +35,8 @@ export const translations = {
     catering: {
       badge: 'Premium experiences',
       title: 'Catering',
-      description: 'You can organize your event with us or at an external venue—we will ensure a unique experience with authentic Japanese cuisine!',
+      description:
+        'You can organize your event with us or at an external venue—we will ensure a unique experience with authentic Japanese cuisine!',
       request: 'Request a Proposal',
       download: 'Download event catalog',
     },
@@ -69,8 +70,10 @@ export const translations = {
     workshopPage: {
       title: 'Sushi Workshop in Siófok',
       badge: 'Gift of an unforgettable experience',
-      description: 'Surprise someone you love – or even yourself – with a special culinary experience where exciting new flavors, an inspiring atmosphere, and Japanese culture come together!',
-      paragraph1: 'During our sushi-making workshop in Siófok, you’ll get an introduction to the exciting world of Japanese cuisine while learning to make delicious maki rolls and nigiri with your own hands. Our professional Sushi Chefs will be by your side throughout the workshop, so even complete beginners can join with confidence!',
+      description:
+        'Surprise someone you love – or even yourself – with a special culinary experience where exciting new flavors, an inspiring atmosphere, and Japanese culture come together!',
+      paragraph1:
+        'During our sushi-making workshop in Siófok, you’ll get an introduction to the exciting world of Japanese cuisine while learning to make delicious maki rolls and nigiri with your own hands. Our professional Sushi Chefs will be by your side throughout the workshop, so even complete beginners can join with confidence!',
       subtitle1: 'Workshop program',
       features: [
         'Welcome drink: honey wine infused with ginger and black rice',
@@ -86,7 +89,29 @@ export const translations = {
       ],
       paragraph2: 'Workshop duration: approximately 2 hours.',
       button: 'Buy Tickets / Register',
-      paragraph3: 'We provide all the necessary ingredients, equipment, and an apron – all you need to do is focus on enjoying the experience and having a great time!',
+      paragraph3:
+        'We provide all the necessary ingredients, equipment, and an apron – all you need to do is focus on enjoying the experience and having a great time!',
+      subtitle2: 'Using Your Voucher',
+      paragraph4: 'The workshop voucher cannot be exchanged for cash.',
+      paragraph5:
+        'Tickets purchased on our website that can be used for any available date can be registered for your preferred scheduled workshop through the Tickets / Registration menu. You can also purchase new tickets in the same section.',
+      paragraph6:
+        'If your booked date no longer works for you, please notify us by email or phone at least 1 week before the event. If you fail to cancel your booking in time, your ticket will become invalid.',
+      paragraph7: 'Tickets can be purchased both online and in person at our store.',
+      paragraph8:
+        'Tickets available at our store include both tickets valid for a specific workshop date and open-date tickets that can be used for a future workshop. For open-date tickets, please let us know in advance by email or phone which workshop you would like to attend.',
+      paragraph9: 'In all cases, you must notify us of your intention to participate at least 1 week before the event.',
+      paragraph10: 'Reservations: +36 70 791 6990',
+      paragraph11: 'Email: info@sushibarhungary.hu',
+      subtitle3: 'Food Allergies and Intolerances',
+      paragraph12:
+        'If you have any food allergies or intolerances, please contact us in advance so that we can make the necessary preparations to accommodate your needs as best as possible.',
+      subtitle4: 'Give the Gift of an Experience!',
+      paragraph13:
+        'A sushi workshop is more than just an activity: it is an experience, an opportunity to learn, spend quality time together, and enjoy a unique culinary adventure all in one.',
+      paragraph14: 'Gift a sushi workshop in Siófok and create your own sushi masterpieces together!',
+      paragraph15:
+        'Gift vouchers can be registered for your preferred scheduled workshop through the Tickets / Registration menu. You can also purchase new tickets in the same section.',
     },
     footer: {
       reservation: 'Table Reservation',
@@ -135,8 +160,10 @@ export const translations = {
     catering: {
       badge: 'Prémium élmény',
       title: 'Rendezvények',
-      description: 'Rendezvényét nálunk vagy akár külső helyszínen is megszervezheti – mi pedig autentikus japán fogásokkal gondoskodunk a különleges élményről! ',
-      paragraph: 'Partner együttműködések hotelekkel, éttermekkel, rendezvényekkel: 50- 1000 fő +. A növekvő vendégigények és elvárások, valamint a dolgozók körülményes betanítása miatt vált népszerűvé ez a szolgáltatásunk. A sushikat egész rollokban szállítva juttatjuk el aszállodákba, ahol az ott dolgozók vágják fel és tálalják ki tematikus vacsorájukra. Egy másik verzió az amikor mi biztosítjuk a tálalást is a helyszínen.',
+      description:
+        'Rendezvényét nálunk vagy akár külső helyszínen is megszervezheti – mi pedig autentikus japán fogásokkal gondoskodunk a különleges élményről! ',
+      paragraph:
+        'Partner együttműködések hotelekkel, éttermekkel, rendezvényekkel: 50- 1000 fő +. A növekvő vendégigények és elvárások, valamint a dolgozók körülményes betanítása miatt vált népszerűvé ez a szolgáltatásunk. A sushikat egész rollokban szállítva juttatjuk el aszállodákba, ahol az ott dolgozók vágják fel és tálalják ki tematikus vacsorájukra. Egy másik verzió az amikor mi biztosítjuk a tálalást is a helyszínen.',
       request: 'Ajánlatot kérek',
       download: 'Letölthető rendezvénykatalógus',
     },
@@ -170,8 +197,10 @@ export const translations = {
     workshopPage: {
       title: 'Sushi Workshop Siófokon',
       badge: 'Ajándékozz különleges élményt!',
-      description: 'Lepd meg szerettedet – vagy akár saját magadat – egy különleges gasztronómiai élménnyel, ahol új ízek, inspiráló hangulat és a japán kultúra találkozik!',
-      paragraph1: 'A siófoki sushi-készítő workshop során betekintést nyerhetsz a japán gasztronómia izgalmas világába, miközben saját kezűleg készíthetsz finom makikat és nigiriket. Profi Sushi Chefjeink végig melletted lesznek, így kezdőként is bátran belevághatsz!',
+      description:
+        'Lepd meg szerettedet – vagy akár saját magadat – egy különleges gasztronómiai élménnyel, ahol új ízek, inspiráló hangulat és a japán kultúra találkozik!',
+      paragraph1:
+        'A siófoki sushi-készítő workshop során betekintést nyerhetsz a japán gasztronómia izgalmas világába, miközben saját kezűleg készíthetsz finom makikat és nigiriket. Profi Sushi Chefjeink végig melletted lesznek, így kezdőként is bátran belevághatsz!',
       subtitle1: 'A workshop programja',
       features: [
         'Érkezéskor gyömbéres-fekete rizses mézbor',
@@ -187,10 +216,29 @@ export const translations = {
       ],
       paragraph2: 'A workshop időtartama: körülbelül 2 óra.',
       button: 'Jegyvásárlás / Jelentkezés',
-      paragraph3: 'Minden szükséges alapanyagot, eszközt és kötényt biztosítunk, neked csak az élményre és a jó hangulatra kell koncentrálnod!',
+      paragraph3:
+        'Minden szükséges alapanyagot, eszközt és kötényt biztosítunk, neked csak az élményre és a jó hangulatra kell koncentrálnod!',
       subtitle2: 'Az utalvány felhasználása',
       paragraph4: 'A workshopra szóló utalvány készpénzre nem váltható.',
-      paragraph5: 'A weboldalunkon vásárolt, szabad időpontra felhasználható jegyeket a Jegyvásárlás / Jelentkezés menüpontban tudjátok regisztrálni arra a meghirdetett időpontra, amelyik számotokra a legmegfelelőbb. Ugyanitt új jegyet is vásárolhattok.'
+      paragraph5:
+        'A weboldalunkon vásárolt, szabad időpontra felhasználható jegyeket a Jegyvásárlás / Jelentkezés menüpontban tudjátok regisztrálni arra a meghirdetett időpontra, amelyik számotokra a legmegfelelőbb. Ugyanitt új jegyet is vásárolhattok.',
+      paragraph6:
+        'Ha a már lefoglalt időpont mégsem megfelelő, kérjük, hogy legalább 1 héttel az esemény előtt jelezzétek felénk e-mailben vagy telefonon. Amennyiben a lefoglalt időpontot nem mondjátok le időben, a jegy érvényét veszti.',
+      paragraph7: 'A jegyek online és üzletünkben személyesen is megvásárolhatók.',
+      paragraph8:
+        'Az üzletünkben vásárolható jegyek között vannak egy konkrét workshop-időpontra érvényes jegyek, valamint olyanok is, amelyek szabadon felhasználhatók egy későbbi workshopra. Ez utóbbi esetben kérjük, hogy előzetesen e-mailben vagy telefonon jelezzétek, melyik workshopon szeretnétek részt venni.',
+      paragraph9: 'A részvételi szándékot minden esetben legalább 1 héttel az esemény előtt szükséges jelezni.',
+      paragraph10: 'Bejelentkezés: 06 70 791 6990',
+      paragraph11: 'E-mail: info@sushibarhungary.hu',
+      subtitle3: 'Ételallergia vagy intolerancia',
+      paragraph12:
+        'Ételallergia vagy ételintolerancia esetén kérjük, hogy előzetesen egyeztessetek velünk, hogy a lehetőségekhez mérten megfelelően fel tudjunk készülni.',
+      subtitle4: 'Ajándékozz élményt!',
+      paragraph13:
+        'Egy sushi workshop nem csupán egy program: élmény, tanulás, közös idő és egy különleges gasztronómiai kaland egyben.',
+      paragraph14: 'Ajándékozz sushi workshopot Siófokon, és készítsétek el együtt a saját sushi-kreációitokat!',
+      paragraph15:
+        'Az ajándékutalványt a Jegyvásárlás / Jelentkezés menüpontban tudjátok regisztrálni arra a meghirdetett időpontra, amelyik számotokra a legmegfelelőbb. Ugyanitt új jegyet is vásárolhattok.',
     },
     footer: {
       reservation: 'Asztalfoglalás',

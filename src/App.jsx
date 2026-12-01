@@ -15,19 +15,21 @@ function PageFallback() {
 
 function App() {
   return (
-    <main>
+    <div className='flex min-h-screen flex-col'>
       <Header />
-      <Suspense fallback={<PageFallback />}>
-        <Routes>
-          <Route path='/' element={<Home />} />
-          <Route path='/menu' element={<Menu />} />
-          <Route path='/about' element={<AboutUs />} />
-          <Route path='/catering' element={<CateringScreen />} />
-          <Route path='/workshop' element={<Workshop />} />
-        </Routes>
-      </Suspense>
+      <main className='flex-1'>
+        <Suspense fallback={<PageFallback />}>
+          <Routes>
+            <Route path='/' element={<Home />} />
+            <Route path='/menu' element={<Menu />} />
+            <Route path='/about' element={<AboutUs />} />
+            <Route path='/catering' element={<CateringScreen />} />
+            <Route path='/workshop' element={<Workshop />} />
+          </Routes>
+        </Suspense>
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }
 
