@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Workshop from './components/Workshop';
+import Snowfall from './components/Snowfall';
 
 const Home = lazy(() => import('./Home'));
 const Menu = lazy(() => import('./components/Menu'));
@@ -16,6 +17,7 @@ function PageFallback() {
 function App() {
   return (
     <div className='flex min-h-screen flex-col'>
+      <Snowfall />
       <Header />
       <main className='flex-1'>
         <Suspense fallback={<PageFallback />}>

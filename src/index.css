@@ -64,4 +64,22 @@
   .section-actions {
     @apply mt-8 flex flex-wrap items-center justify-end gap-4 sm:gap-6;
   }
+
+  .snowfall {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    overflow: hidden;
+  }
+
+  .snowfall canvas {
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall {
+    display: none;
+  }
 }

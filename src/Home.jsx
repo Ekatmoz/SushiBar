@@ -24,7 +24,7 @@ const Home = () => {
           <div className='relative bg-opacity-60 bg-white border border-gray-200 rounded-lg shadow-xl max-w-lg w-full mx-4 p-6 z-10'>
             <div
               className='w-full h-64 rounded-xl bg-center bg-cover bg-no-repeat border-2 border-gray-200'
-              style={{ backgroundImage: "url('/delivery.webp')" }}
+              style={{ backgroundImage: "url('/christmas.webp')" }}
             ></div>
             <h3 className='text-lg text-center text-gray-900 mt-6 text-pretty sm:text-xl/8'>
               🍜 Nincs kiszállítási díj!🥢
