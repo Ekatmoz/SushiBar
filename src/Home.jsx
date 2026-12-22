@@ -32,6 +32,9 @@ const Home = () => {
             <p className='text-base text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-lg'>
               Minden weboldalunkon leadott rendelést bármelyik szállítási területünkre díjmentesen szállítjuk ki!
             </p>
+            <p className='text-base text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-lg'>
+              Kellemes karácsonyi készülődést kívánunk mindenkinek! 🎄✨
+            </p>
             <div className='mt-6 flex justify-end gap-2'>
               <a
                 className='px-4 py-2 bg-gray-600 rounded hover:bg-gray-300'
