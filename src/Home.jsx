@@ -29,19 +29,15 @@ const Home = () => {
             <h3 className='text-md text-center text-gray-900 mt-4 text-pretty sm:text-xl/6'>
               🎄 Kedves Vendégeink! 🎄
             </h3>
-            <p className='text-sm text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-sm'>
-              December 24-re minden előrendelési helyünk betelt, így erre a napra sajnos már nem tudunk több rendelést
-              fogadni. ❤️ Weboldalunkon a rendelési lehetőség adminisztrációs okok miatt átmenetileg szünetel.
-            </p>
-
-            <p className='text-sm text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-sm'>
-              🚗 Addig is a telefonon leadott rendeléseiteket december 22-én és 23-án Siófokon és környékén INGYENESEN
-              kiszállítjuk!
-            </p>
-            <p className='text-sm text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-sm'>
+            <p className='text-base text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-lg'>
               🥂 Szilveszteri előrendeléseiteket december 27. és 29. között várjuk szeretettel!
             </p>
-
+            <p className='text-base text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-lg'>
+              Minden weboldalunkon leadott rendelést bármelyik szállítási területünkre díjmentesen szállítjuk ki!
+            </p>
+            <p className='text-base text-center text-gray-900 mt-3 leading-7 text-pretty sm:text-lg'>
+              Kellemes ünnepeket kívánunk mindenkinek! 🎄✨
+            </p>
             <div className='mt-6 flex justify-end gap-2'>
               <a
                 className='px-4 py-2 bg-gray-600 rounded hover:bg-gray-300'
